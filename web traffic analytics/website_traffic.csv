@@ -1,0 +1,11 @@
+UserID,Page,SessionDuration,PageViews,Bounce
+101,Home,120,5,No
+102,Products,90,3,Yes
+103,Home,300,8,No
+104,Contact,60,2,Yes
+105,Products,180,6,No
+106,Home,240,7,No
+107,Services,100,4,Yes
+108,Products,220,5,No
+109,Contact,50,1,Yes
+110,Services,190,6,No
